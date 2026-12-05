@@ -6,6 +6,13 @@ Built with .NET 8, React 19, Three.js and Qdrant. MIT licensed.
 
 ![SensorMind: asset tree, 3D floor view with a selected refrigerator, and its live sensor tags](docs/images/phase1-equipment.png)
 
+## How it works
+
+The API reads and validates the plant config, then simulates a reading for every sensor tag every 2 seconds.
+The React UI loads the plant structure and history over REST, and receives live readings over Server-Sent Events.
+
+![Architecture: the .NET 8 API feeding the React UI](docs/images/architecture.png)
+
 ## Run it
 
 Needs the .NET 8 SDK, Node 20+ and Docker (for PostgreSQL and Qdrant):
@@ -22,13 +29,6 @@ cd frontend && npm install && npm run dev
 ```
 
 **Sign in:** users are stored in PostgreSQL. A `guest` / `guest` user is created on first run, and the login page has a **Login as Guest** button that fills in those credentials.
-
-## How it works
-
-The API reads and validates the plant config, then simulates a reading for every sensor tag every 2 seconds.
-The React UI loads the plant structure and history over REST, and receives live readings over Server-Sent Events.
-
-![Architecture: the .NET 8 API feeding the React UI](docs/images/architecture.png)
 
 ## License
 

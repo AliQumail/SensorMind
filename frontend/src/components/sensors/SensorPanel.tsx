@@ -113,7 +113,7 @@ function Overview({ title, subtitle, assets }: { title: string; subtitle: string
 function Stat({ label, value, tone }: { label: string; value: number; tone?: string }) {
   return (
     <div className="rounded-lg border border-border bg-surface-raised px-2 py-1.5">
-      <dt className="text-[11px] tracking-wide text-text-muted uppercase">{label}</dt>
+      <dt className="text-[12px] tracking-wide text-text-muted uppercase">{label}</dt>
       <dd className={`font-mono text-lg font-semibold tabular ${tone ?? ''}`}>{value}</dd>
     </div>
   )

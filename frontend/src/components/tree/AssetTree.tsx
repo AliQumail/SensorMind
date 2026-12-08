@@ -121,7 +121,7 @@ function TreeNode({ label, meta, depth, status, selected, onSelect, expanded, on
         >
           <StatusDot status={status} />
           <span className="truncate">{label}</span>
-          {meta && <span className="ml-auto shrink-0 font-mono text-[11px] text-text-muted">{meta}</span>}
+          {meta && <span className="ml-auto shrink-0 font-mono text-[12px] text-text-muted">{meta}</span>}
         </button>
         {selected && <span className="sr-only">(selected)</span>}
       </div>

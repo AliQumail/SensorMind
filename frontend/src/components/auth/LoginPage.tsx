@@ -43,24 +43,24 @@ export function LoginPage({ onLoggedIn }: { onLoggedIn: (user: LoginResult) => v
 
   return (
     <div className="grid min-h-full lg:h-dvh lg:grid-cols-[68fr_32fr]">
-      <section className="hidden min-h-0 flex-col gap-7 bg-surface px-14 py-9 lg:flex">
-        <Logo />
-        <div className="flex min-h-0 flex-1 items-center justify-center [container-type:size]">
-          <img
-            src={plantIllustration}
-            alt="Isometric two-storey building with callouts for a chilled cabinet, a freezer and a cabinet whose temperature is rising"
-            className="aspect-[1100/575] w-[min(100cqw,calc(100cqh*1100/575))] rounded-2xl shadow-[0_12px_40px_rgb(59_47_40/0.12)]"
-          />
+      <section className="relative hidden min-h-0 overflow-hidden bg-surface lg:block">
+        <img
+          src={plantIllustration}
+          alt="Isometric two-storey building with callouts for a chilled cabinet, a freezer and a cabinet whose temperature is rising"
+          className="absolute inset-0 size-full object-cover object-top"
+        />
+        <div className="absolute top-9 left-14">
+          <Logo />
         </div>
-        <div className="max-w-lg">
+        <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-surface via-surface/80 to-transparent px-14 pt-14 pb-10">
           <h1 className="max-w-md text-3xl leading-tight font-semibold tracking-tight">Every floor of your plant, in one live view.</h1>
-          <p className="mt-3 text-text-muted">
+          <p className="mt-3 max-w-md text-text-muted">
             Asset health, warnings and alarms from the shop floor, laid out the way your site is actually built.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto flex w-full max-w-md flex-col justify-center gap-6 border-border bg-bg px-6 py-10 sm:px-10 lg:max-w-none lg:overflow-y-auto lg:border-l">
+      <section className="mx-auto flex w-full max-w-md flex-col justify-center gap-6 border-border bg-bg px-6 py-8 sm:px-10 lg:max-w-none lg:overflow-y-auto lg:border-l">
         <div className="lg:hidden">
           <Logo />
         </div>

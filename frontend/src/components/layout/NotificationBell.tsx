@@ -126,7 +126,7 @@ function Bell() {
         {unread > 0 && (
           <span
             aria-hidden
-            className={`absolute -top-1 -right-1 grid min-w-4 place-items-center rounded-full px-1 text-[0.65rem] leading-4 font-semibold ring-2 ring-surface-raised ${PULSE[unreadSeverity]} ${
+            className={`absolute -top-1 -right-1 grid min-w-4 place-items-center rounded-full px-1 text-[0.7125rem] leading-4 font-semibold ring-2 ring-surface-raised ${PULSE[unreadSeverity]} ${
               unreadSeverity === 'alarm' ? 'bg-alarm text-white' : 'bg-warning text-text'
             }`}
           >

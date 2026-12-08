@@ -74,8 +74,16 @@
   --color-warning-text: var(--status-warning-text);
   --color-alarm-text: var(--status-alarm-text);
 
-  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono Variable', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* 1px above Tailwind's defaults. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-2xl: 1.5625rem;
+  --text-3xl: 1.9375rem;
 
   --shadow-soft: var(--shadow-soft);
   --radius-panel: var(--radius-panel);
@@ -89,8 +97,7 @@
   }
 
   body {
-    @apply bg-bg font-sans text-text antialiased;
-    font-feature-settings: 'cv11', 'ss01';
+    @apply bg-bg font-sans text-base text-text antialiased;
   }
 
   :focus-visible {

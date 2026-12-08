@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 575" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Isometric two-storey building with callouts for a chilled cabinet, a freezer and a cabinet whose temperature is rising">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Isometric two-storey building with callouts for a chilled cabinet, a freezer and a cabinet whose temperature is rising">
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ccd6d2"/><stop offset="1" stop-color="#ede1cc"/></linearGradient></defs>
 <rect width="1100" height="575" fill="url(#sky)"/>
-<rect y="208" width="1100" height="367" fill="#d8c8a8"/>
+<rect y="208" width="1100" height="552" fill="#d8c8a8"/>
 <g fill="#fdfbf6"><ellipse cx="60" cy="80" rx="36.0" ry="9.0"/><ellipse cx="78.0" cy="73.0" rx="20.0" ry="10.0"/><ellipse cx="46.0" cy="77.0" rx="14.0" ry="8.0"/></g>
 <g fill="#fdfbf6"><ellipse cx="150" cy="28" rx="32.4" ry="8.1"/><ellipse cx="166.2" cy="21.7" rx="18.0" ry="9.0"/><ellipse cx="137.4" cy="25.3" rx="12.6" ry="7.2"/></g>
 <g fill="#fdfbf6"><ellipse cx="930" cy="52" rx="36.0" ry="9.0"/><ellipse cx="948.0" cy="45.0" rx="20.0" ry="10.0"/><ellipse cx="916.0" cy="49.0" rx="14.0" ry="8.0"/></g>
@@ -49,9 +49,9 @@
 <rect x="666" y="160" width="26" height="48" fill="#dbccb6"/>
 <rect x="698" y="138" width="8" height="70" fill="#dbccb6"/>
 <rect x="708" y="192" width="22" height="16" fill="#dbccb6"/>
-<polygon points="22.0,368.0 290.0,228.0 915.0,546.0 915.0,575.0 400.0,575.0" fill="#e6dccb" stroke="none"/>
+<polygon points="22.0,368.0 290.0,228.0 915.0,546.0 915.0,760.0 738.0,760.0" fill="#e6dccb" stroke="none"/>
 <polyline points="62,396 310,268" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="10 9" opacity="0.8"/>
-<polyline points="62,396 400,575" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="10 9" opacity="0.8"/>
+<polyline points="62,396 749,760" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="10 9" opacity="0.8"/>
 <line x1="125" y1="305" x2="125" y2="354.5" stroke="#6b4a33" stroke-width="2.5"/>
 <polygon points="125,255.5 108.5,313.8 141.5,313.8" fill="#728f63" stroke="#4a3a2e" stroke-width="0.8" stroke-linejoin="round"/>
 <polygon points="125,255.5 141.5,313.8 128.3,313.8" fill="#5d7650"/>
@@ -175,7 +175,7 @@
 <line x1="122" y1="255.0" x2="176" y2="290" stroke="#4a3a2e" stroke-width="1"/>
 <circle cx="176" cy="290" r="2.5" fill="#4a3a2e"/>
 <rect x="6" y="244" width="116" height="22" rx="3" fill="#fcf9f4" stroke="#8a7a6a"/>
-<text x="16" y="259" font-size="11" letter-spacing="1.2" fill="#5a4a3e">L0 · SALES FLOOR</text>
+<text x="16" y="259" font-size="10" letter-spacing="0.6" fill="#5a4a3e">L0 · SALES FLOOR</text>
 <line x1="154" y1="418.0" x2="170" y2="430" stroke="#4a3a2e" stroke-width="1"/>
 <circle cx="170" cy="430" r="2.5" fill="#4a3a2e"/>
 <rect x="6" y="398" width="148" height="40" rx="3" fill="#fcf9f4" stroke="#8a7a6a"/>

@@ -31,7 +31,7 @@ Where the spec was ambiguous, or where implementation forced a choice, this file
 | 16 | **3D labels are a projected DOM overlay** (`SceneLabelRegistry`), not drei `<Html>`. | drei `<Html>` creates a React root per label. Under React 19 StrictMode these roots crashed with `removeChild` errors when a floor unmounted. The overlay is ordinary React, positioned with transforms in `useFrame`. |
 | 17 | **Selection is shown with accent edges plus a footprint pad**, not drei `<Outlines>`. | Inverted-hull outlines were invisible at plant scale in world units and produced artefacts in screen-space mode. Edges plus a pad read clearly from any angle. Status keeps the emissive tint, as the spec asks. |
 | 18 | **Contrast adjustments to the palette** (WCAG AA, measured): `--text-muted` is `#736356` instead of `#7A6A5D` (4.42:1 on `--surface`). Accent-coloured text and primary buttons use `--accent-hover`/`--accent-text`. Status text uses darker `*-text` variants. | The spec colours stay as the tokens for fills, rings, dots and the 3D scene. Only text pairings that failed AA were changed. |
-| 19 | **Fonts are self-hosted** via `@fontsource-variable` (Inter, JetBrains Mono). | No third-party font requests, and it works offline and on GitHub Pages. |
+| 19 | **Fonts are self-hosted** via `@fontsource-variable` (Hanken Grotesk, JetBrains Mono). | No third-party font requests, and it works offline and on GitHub Pages. |
 | 20 | **Dev uses the Vite proxy** for `/api`. Production uses `VITE_API_BASE_URL`. | The browser sees a single origin locally, so no CORS setup is needed for development. |
 
 ### Data

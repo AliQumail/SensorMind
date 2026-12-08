@@ -87,7 +87,7 @@ function TenantMenu({ nav }: { nav: HeaderNav }) {
                 <div className="flex items-center gap-2 bg-surface-hover px-3 py-2">
                   <Icon d={ICONS.tenant} className="size-5 text-accent-text" />
                   <div className="min-w-0 flex-1">
-                    <p className="text-[0.65rem] font-semibold tracking-wider text-text-muted uppercase">Tenant</p>
+                    <p className="text-[0.7125rem] font-semibold tracking-wider text-text-muted uppercase">Tenant</p>
                     <p className="truncate text-sm font-semibold">{t.name}</p>
                   </div>
                   {nav.isAdmin && (
@@ -107,7 +107,7 @@ function TenantMenu({ nav }: { nav: HeaderNav }) {
                 </div>
 
                 <div className="p-1">
-                  <p className="px-2 pt-1 pb-0.5 text-[0.65rem] font-semibold tracking-wider text-text-muted uppercase">Sites</p>
+                  <p className="px-2 pt-1 pb-0.5 text-[0.7125rem] font-semibold tracking-wider text-text-muted uppercase">Sites</p>
                   {sites.length === 0 && <p className="px-2 py-1 text-sm text-text-muted italic">No sites yet</p>}
                   {sites.map((s) => {
                     const selected = s.id === nav.siteId

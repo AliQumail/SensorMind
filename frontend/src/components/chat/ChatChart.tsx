@@ -17,13 +17,13 @@ export function ChatChart({ chart }: { chart: ChatChartData }) {
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={chart.points} margin={{ top: 8, right: 8, bottom: 0, left: 0 }}>
               <CartesianGrid stroke="var(--border)" strokeDasharray="3 3" />
-              <XAxis dataKey="t" tickFormatter={time} tick={{ fontSize: 10, fill: 'var(--text-muted)' }} minTickGap={32} />
-              <YAxis domain={['auto', 'auto']} width={40} tick={{ fontSize: 10, fill: 'var(--text-muted)' }} />
+              <XAxis dataKey="t" tickFormatter={time} tick={{ fontSize: 11, fill: 'var(--text-muted)' }} minTickGap={32} />
+              <YAxis domain={['auto', 'auto']} width={40} tick={{ fontSize: 11, fill: 'var(--text-muted)' }} />
               <ReferenceArea y1={chart.nominalMin} y2={chart.nominalMax} fill="var(--status-normal)" fillOpacity={0.1} stroke="none" />
               <Tooltip
                 labelFormatter={(t) => time(Number(t))}
                 formatter={(value) => [`${value} ${chart.unit}`, chart.name]}
-                contentStyle={{ fontSize: 12, background: 'var(--surface-raised)', border: '1px solid var(--border)' }}
+                contentStyle={{ fontSize: 13, background: 'var(--surface-raised)', border: '1px solid var(--border)' }}
               />
               <Line type="monotone" dataKey="v" stroke="var(--accent)" strokeWidth={1.5} dot={false} isAnimationActive={false} />
             </LineChart>
